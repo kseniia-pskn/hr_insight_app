@@ -1,0 +1,10 @@
+streamlit
+pandas
+sqlalchemy>=2.0.0
+pyodbc
+azure-identity
+python-dotenv
+matplotlib
+numpy
+plotly
+
